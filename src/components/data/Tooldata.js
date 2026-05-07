@@ -1,0 +1,30 @@
+const data2=[
+    {
+        tool:"Figma"
+    },
+    {
+        tool:"React"
+    },
+    {
+        tool:"Node.js"
+    },
+    {
+        tool:"Docker"
+    },
+    {
+        tool:"Sketch"
+    },
+    {
+        tool:"TypeScript"
+    },
+    {
+        tool:"MongoDB"
+    },
+    {
+        tool:"Kubernetes"
+    },
+    {
+        tool:"MySQL"
+    }
+]
+export default data2
